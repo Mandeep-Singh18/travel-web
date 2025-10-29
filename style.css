@@ -109,11 +109,7 @@ ul { list-style: none; }
 .sidebar-close:hover {
     color: var(--text-primary);
 }
-
-.content-area {
-    padding: 24px;
-    /* On mobile, it's just a simple container */
-}
+    
 
 @media (min-width: 768px) {
 
