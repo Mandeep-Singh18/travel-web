@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singla Travels Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+                <div class="logo-placeholder">S</div>
+                <span>Singla Travels</span>
+            </div>
+            <button class="sidebar-close" id="sidebar-close">
+                <i class='bx bx-x'></i>
+            </button>
+        </div>
+
+        <nav class="sidebar-nav">
+            <span class="menu-title">MENU</span>
+            <ul>
+                <li>
+                    <a href="#" class="active">
+                        <i class='bx bxs-dashboard'></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class='bx bxs-package'></i>
+                        <span>Tour Packages</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class='bx bxs-map-alt'></i>
+                        <span>Destinations</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class='bx bxs-book-content'></i>
+                        <span>Bookings</span>
+                        <span class="new-badge">New</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class='bx bxs-wallet'></i>
+                        <span>Billing</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class='bx bxs-file'></i>
+                        <span>Records</span>
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="sidebar-footer-nav">
+                <li>
+                    <a href="#">
+                        <i class='bx bxs-user-circle'></i>
+                        <span>Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class='bx bxs-cog'></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="main-content">
+
+        <header class="header">
+
+            <button class="menu-toggle" id="menu-toggle">
+                <div class="logo-placeholder">S</div>
+            </button>
+
+            <div class="user-welcome">
+                <div class="avatar-placeholder">
+                    <img src="https://images.pexels.com/photos/18035231/pexels-photo-18035231/free-photo-of-two-young-men-standing-back-to-back-and-smiling.jpeg?auto=compress&cs=tinysrgb"
+                        alt="">
+                </div>
+                <div class="user-info">
+                    <strong>Welcome to Singla Travels</strong>
+                    <span>Plan your next adventure! 🌲</span>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <div class="btn btn-secondary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-bell text-[#111111] dark:text-white sm:w-[18px] sm:h-[18px] lg:w-[20px] lg:h-[20px]">
+                        <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
+                        <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+                    </svg>
+                </div>
+                <button class="btn btn-primary">+ Book Now</button>
+            </div>
+
+        </header>
+
+        <main class="content-area">
+            <div class="discover-section">
+                <div>
+                    <h1>
+                        Discover India's
+                        <span class="highlight">Beautiful
+                            <br>
+                            Destinations</span>
+                    </h1>
+                    <p>
+                        Experience the magic of India's diverse landscapes, from
+                        the majestic Himalayas to the serene valleys of Kashmir.
+                        Singla Travels makes your dream journey a reality.
+                    </p>
+
+                    <div class="stats-reviews">
+                        <div class="stars">
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star-half'></i>
+                        </div>
+                        <span><strong>4.9</strong> (2,500+ reviews)</span>
+                        <span class="divider">|</span>
+                        <span class="experience"><strong>15+ Years</strong> of Excellence</span>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="btn btn-primary">Explore Packages</button>
+                        <button class="btn btn-secondary">
+                            <i class='bx bx-play-circle'></i>
+                            Watch Videos
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <img class="discover-section-img"
+                        src="https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="">
+                </div>
+            </div>
+            <section class="about-section">
+                <div class="about-header">
+                    <h2>About Singla Travels</h2>
+                    <p>
+                        With over 15 years of experience in the travel industry, Singla Travels has been your
+                        trusted
+                        partner in exploring India's incredible diversity. From the snow-capped peaks of the
+                        Himalayas
+                        to the serene valleys of Kashmir, we specialize in creating unforgettable journeys tailored
+                        to
+                        your dreams.
+                    </p>
+                </div>
+
+                <div class="about-cards">
+                    <div class="card">
+                        <div class="card-icon icon-dest">
+                            <i class='bx bx-map-alt'></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>50+ Destinations</h3>
+                            <p>Covering all major tourist spots across India</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon icon-travel">
+                            <i class='bx bx-group'></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>10,000+ Happy Travelers</h3>
+                            <p>Creating memories for families and adventurers</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon icon-award">
+                            <i class='bx bx-award'></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Award Winning Service</h3>
+                            <p>Recognized for excellence in travel industry</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon icon-support">
+                            <i class='bx bx-time-five'></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>24/7 Support</h3>
+                            <p>Round the clock assistance for your journey</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="packages-section">
+
+                <div class="section-header">
+                    <div class="section-header-title">
+                        <h2>Popular Tour Packages</h2>
+                        <p>Discover our carefully crafted tours with detailed itineraries and authentic experiences
+                        </p>
+                    </div>
+                    <a href="#" class="view-all-link">View All Packages</a>
+                </div>
+
+                <nav class="package-filters">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">Himalayas</button>
+                    <button class="filter-btn">Kashmir</button>
+                    <button class="filter-btn">Himachal</button>
+                    <button class="filter-btn">Uttarakhand</button>
+                </nav>
+
+                <div class="package-grid">
+
+                    <div class="package-card">
+                        <div class="package-card-image">
+                            <img src="https://images.pexels.com/photos/853155/pexels-photo-853155.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Kashmir Valley">
+                            <span class="package-tag">Kashmir</span>
+                            <span class="package-rating">
+                                <i class='bx bxs-star'></i> 4.9
+                            </span>
+                        </div>
+                        <div class="package-card-content">
+                            <h3>Kashmir Valley Paradise</h3>
+                            <div class="package-location">
+                                <i class='bx bxs-map'></i>
+                                <span>Kashmir</span>
+                            </div>
+                            <div class="package-details">
+                                <span><i class='bx bxs-calendar-alt'></i> 5 Days</span>
+                                <span><i class='bx bxs-group'></i> 4-8 people</span>
+                            </div>
+                            <div class="package-features">
+                                <span>Houseboat Stay</span>
+                                <span>Dal Lake</span>
+                                <span>Shikara Ride</span>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <strong>₹28000.00</strong> /person
+                                </div>
+                                <div class="package-reviews">
+                                    <div class="stars">
+                                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i
+                                            class='bx bxs-star'></i><i class='bx bxs-star'></i><i
+                                            class='bx bxs-star-half'></i>
+                                    </div>
+                                    <span>(456)</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-book">View Details & Book</a>
+                        </div>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-card-image">
+                            <img
+                                src="https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=600">
+                            <span class="package-tag">Himalayas</span>
+                            <span class="package-rating">
+                                <i class='bx bxs-star'></i> 4.8
+                            </span>
+                        </div>
+                        <div class="package-card-content">
+                            <h3>Himalayan Adventure Trek</h3>
+                            <div class="package-location">
+                                <i class='bx bxs-map'></i>
+                                <span>Himalayas</span>
+                            </div>
+                            <div class="package-details">
+                                <span><i class='bx bxs-calendar-alt'></i> 7 Days</span>
+                                <span><i class='bx bxs-group'></i> 8-12 people</span>
+                            </div>
+                            <div class="package-features">
+                                <span>Base Camp Trek</span>
+                                <span>Mountain Views</span>
+                                <span>Local Cuisine</span>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <strong>₹35000.00</strong> /person
+                                </div>
+                                <div class="package-reviews">
+                                    <div class="stars">
+                                        <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i
+                                            class='bx bxs-star'></i><i class='bx bxs-star'></i><i
+                                            class='bx bxs-star'></i>
+                                    </div>
+                                    <span>(324)</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-primary btn-book">View Details & Book</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="booking-contact-section">
+                <div class="booking-header">
+                    <h2>Book Your Dream Journey</h2>
+                    <p>
+                        Ready to explore India's magnificent destinations? Fill out the form below and our
+                        travel experts will create a personalized itinerary just for you.
+                    </p>
+                </div>
+
+                <div class="booking-grid">
+                    <div class="booking-form-card">
+                        <h3>Quick Booking Form</h3>
+                        <form>
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="emailAddress">Email Address *</label>
+                                <input type="email" id="emailAddress" placeholder="your.email@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phoneNumber">Phone Number *</label>
+                                <input type="tel" id="phoneNumber" value="+91 XXXXX XXXXX">
+                            </div>
+                            <div class="form-group-inline">
+                                <div class="form-group">
+                                    <label for="destination">Destination *</label>
+                                    <select id="destination">
+                                        <option value="">Select destination</option>
+                                        <option value="kashmir">Kashmir</option>
+                                        <option value="shimla">Shimla</option>
+                                        <option value="goa">Goa</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="packageType">Package Type</label>
+                                    <select id="packageType">
+                                        <option value="">Select package type</option>
+                                        <option value="adventure">Adventure</option>
+                                        <option value="cultural">Cultural</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group-inline">
+                                <div class="form-group">
+                                    <label for="startDate">Start Date *</label>
+                                    <input type="date" id="startDate" placeholder="dd-mm-yy">
+                                </div>
+                                <div class="form-group">
+                                    <label for="endDate">End Date</label>
+                                    <input type="date" id="endDate" placeholder="dd-mm-yy">
+                                </div>
+                                <div class="form-group">
+                                    <label for="travelers">Travelers *</label>
+                                    <select id="travelers">
+                                        <option value="2">2 People</option>
+                                        <option value="1">1 Person</option>
+                                        <option value="3">3 People</option>
+                                        <option value="4">4+ People</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="specialRequests">Special Requests</label>
+                                <textarea id="specialRequests" rows="3"
+                                    placeholder="Any special requirements, dietary restrictions, or preferences..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary form-submit-btn">
+                                Submit Booking Request <i class='bx bx-right-arrow-alt'></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="contact-advantages-column">
+                        <div class="get-in-touch-card">
+                            <h3>Get In Touch</h3>
+                            <div class="contact-item">
+                                <div class="contact-icon contact-call">
+                                    <i class='bx bx-phone'></i>
+                                </div>
+                                <div class="contact-info">
+                                    <span>Call us directly</span>
+                                    <strong>+91 98765 43210</strong>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon contact-email">
+                                    <i class='bx bx-envelope'></i>
+                                </div>
+                                <div class="contact-info">
+                                    <span>Email us</span>
+                                    <strong>info@singlatravels.com</strong>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon contact-hours">
+                                    <i class='bx bx-time'></i>
+                                </div>
+                                <div class="contact-info">
+                                    <span>Working Hours</span>
+                                    <strong>Mon - Sat: 9 AM - 8 PM</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="why-book-card">
+                            <h3>Why Book With Us?</h3>
+                            <div class="advantage-item">
+                                <div class="advantage-icon icon-dest">
+                                    <i class='bx bx-map-pin'></i>
+                                </div>
+                                <div class="advantage-info">
+                                    <h4>Expert Local Knowledge</h4>
+                                    <p>15+ years of experience in Indian tourism</p>
+                                </div>
+                            </div>
+                            <div class="advantage-item">
+                                <div class="advantage-icon icon-travel">
+                                    <i class='bx bx-user-check'></i>
+                                </div>
+                                <div class="advantage-info">
+                                    <h4>Personalized Service</h4>
+                                    <p>Custom itineraries tailored to your preferences</p>
+                                </div>
+                            </div>
+                            <div class="advantage-item">
+                                <div class="advantage-icon icon-award">
+                                    <i class='bx bx-calendar-check'></i>
+                                </div>
+                                <div class="advantage-info">
+                                    <h4>Flexible Booking</h4>
+                                    <p>Easy cancellation and modification policies</p>
+                                </div>
+                            </div>
+                            <div class="advantage-item">
+                                <div class="advantage-icon icon-support">
+                                    <i class='bx bx-support'></i>
+                                </div>
+                                <div class="advantage-info">
+                                    <h4>24/7 Support</h4>
+                                    <p>Round-the-clock assistance during your trip</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="site-footer">
+
+                <div class="newsletter-cta">
+                    <div class="newsletter-content">
+                        <h3>Stay Updated with Travel Insights</h3>
+                        <p>Get the latest travel tips, destination guides, and exclusive package deals delivered to
+                            your inbox.</p>
+                    </div>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe Now</button>
+                    </form>
+                </div>
+
+                <div class="footer-main">
+                    <div class="footer-column footer-about">
+                        <div class="sidebar-logo">
+                            <div class="logo-placeholder">S</div>
+                            <span>Singla Travels</span>
+                        </div>
+                        <p>
+                            Your trusted partner for exploring India's magnificent destinations.
+                            From the Himalayas to Kashmir, we create unforgettable travel
+                            experiences with safety and authenticity at the forefront.
+                        </p>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                            <a href="#" aria-label="Instagram"><i class='bx bxl-instagram-alt'></i></a>
+                            <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                            <a href="#" aria-label="Youtube"><i class='bx bxl-youtube'></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-column footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#">Tour Packages</a></li>
+                            <li><a href="#">Destinations</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Customer Reviews</a></li>
+                            <li><a href="#">Travel Blog</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column footer-links">
+                        <h4>Popular Destinations</h4>
+                        <ul>
+                            <li><a href="#">Kashmir Valley</a></li>
+                            <li><a href="#">Himalayas Trek</a></li>
+                            <li><a href="#">Shimla-Manali</a></li>
+                            <li><a href="#">Uttarakhand</a></li>
+                            <li><a href="#">Ladakh Adventure</a></li>
+                            <li><a href="#">Spiti Valley</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column footer-contact">
+                        <h4>Contact Information</h4>
+                        <ul>
+                            <li>
+                                <i class='bx bxs-map'></i>
+                                <span>123 Travel Street, New Delhi, India 110001</span>
+                            </li>
+                            <li>
+                                <i class='bx bxs-phone-call'></i>
+                                <span>+91 98765 43210<br>+91 87654 32109</span>
+                            </li>
+                            <li>
+                                <i class='bx bxs-envelope'></i>
+                                <span>info@singlatravels.com</span>
+                            </li>
+                            <li>
+                                <i class='bx bxs-time-five'></i>
+                                <span>Mon - Sat: 9:00 AM - 8:00 PM<br>Sunday: 10:00 AM - 6:00 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="copyright-text">
+                        &copy; 2025 Singla Travels. All rights reserved. <br>
+                        Registered Travel Agency • License No: TRV-2024-DL-001234
+                    </div>
+                    <div class="footer-legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cancellation Policy</a>
+                        <a href="#">Travel Insurance</a>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <div class="overlay" id="overlay"></div>
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const menuToggle = document.getElementById('menu-toggle');
+        const sidebarClose = document.getElementById('sidebar-close');
+        const overlay = document.getElementById('overlay');
+
+        function openSidebar() {
+            sidebar.classList.add('open');
+            overlay.classList.add('open');
+        }
+
+        function closeSidebar() {
+            sidebar.classList.remove('open');
+            overlay.classList.remove('open');
+        }
+
+        menuToggle.addEventListener('click', openSidebar);
+        sidebarClose.addEventListener('click', closeSidebar);
+        overlay.addEventListener('click', closeSidebar);
+    </script>
+</body>
+
+</html>
