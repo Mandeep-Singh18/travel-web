@@ -336,7 +336,7 @@ ul { list-style: none; }
 /* ==== DISCOVER SECTION ==== */
 .discover-section {
     display: flex;
-    padding: 40px;
+    padding: 10px;
 }
 
 .discover-section h1 {
@@ -403,7 +403,7 @@ ul { list-style: none; }
 .about-section {
     /* Adds space above this new section */
     margin-top: 60px;
-    padding: 40px;
+    padding: 10px;
     border-top: 1px solid #333; /* Optional separator line */
 }
 
@@ -444,11 +444,13 @@ ul { list-style: none; }
     flex-direction: column;
     gap: 20px;
     height: 300px;
+    align-items: center;
 }
 
 .card-icon {
     width: 80px;
     height: 80px;
+
     border-radius: 12px;
     display: grid;
     place-items: center;
@@ -538,7 +540,7 @@ ul { list-style: none; }
 */
 .packages-section {
     margin-top: 60px;
-    padding: 40px;
+    padding: 10px;
     border-top: 1px solid #333;
 }
 
@@ -813,7 +815,7 @@ ul { list-style: none; }
 */
 .booking-contact-section {
     margin-top: 60px;
-    padding: 40px;
+    padding: 10px;
     border-top: 1px solid #333;
 }
 
@@ -849,6 +851,7 @@ ul { list-style: none; }
     background-color: var(--bg-dark-secondary);
     border-radius: 12px;
     padding: 30px;
+    height: 70vh;
 }
 
 .booking-form-card h3 {
@@ -856,12 +859,13 @@ ul { list-style: none; }
     font-weight: 600;
     margin-bottom: 30px;
     color: var(--text-primary);
+    text-align: center;
 }
 
 .booking-form-card form {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 40px;
 }
 
 .form-group {
@@ -946,7 +950,7 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 .contact-advantages-column {
     display: flex;
     flex-direction: column;
-    height: 106vh;
+    height: 70vh;
     gap: 20px;
 }
 
@@ -1062,6 +1066,9 @@ input[type="date"]::-webkit-calendar-picker-indicator {
         margin-top: 80px;
         padding-top: 60px;
     }
+    .booking-form-card {
+        height: 100vh;
+    }
     .booking-header h2 {
         font-size: 2.5rem;
     }
@@ -1078,6 +1085,7 @@ input[type="date"]::-webkit-calendar-picker-indicator {
         flex-direction: row; /* Allow horizontal arrangement if space */
         flex-wrap: wrap; /* Wrap if not enough space */
         justify-content: center;
+        height: 100vh;
     }
     .get-in-touch-card, .why-book-card {
         flex: 1; /* Allow cards to grow and shrink */
@@ -1104,7 +1112,7 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 */
 .site-footer {
     margin-top: 60px;
-    padding: 40px;
+    padding: 10px;
     border-top: 1px solid #333;
     /* Add some padding at the very bottom */
     padding-bottom: 24px;
