@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singla Travels Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-content">
+    <header class="header">
+
+        <button class="menu-toggle" id="menu-toggle">
+            <div class="logo-placeholder">S</div>
+        </button>
+
+        <a href="index.html">
+            <div class="user-welcome">
+                <div class="avatar-placeholder">
+                    <img src="https://images.pexels.com/photos/18035231/pexels-photo-18035231/free-photo-of-two-young-men-standing-back-to-back-and-smiling.jpeg?auto=compress&cs=tinysrgb"
+                        alt="">
+                </div>
+                <div class="user-info">
+                    <strong>Welcome to Singla Travels</strong>
+                    <span>Plan your next adventure! 🌲</span>
+                </div>
+            </div>
+        </a>
+
+
+        <div class="header-actions">
+            <button onclick="redirectToForm()" class="btn btn-primary">+ Book Now</button>
+        </div>
+
+    </header>
+    <main class="content-area">
+        <section class="packages-section" style="margin-top: 0px; border-top: 0;">
+            <div class="section-header">
+                <div class="section-header-title">
+                    <h2>Popular Tour Packages</h2>
+                    <p>Discover our carefully crafted tours with detailed itineraries and authentic experiences
+                    </p>
+                </div>
+            </div>
+
+            <nav class="package-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Himalayas</button>
+                <button class="filter-btn">Kashmir</button>
+                <button class="filter-btn">Himachal</button>
+                <button class="filter-btn">Uttarakhand</button>
+            </nav>
+
+            <div class="package-grid" id="package-grid-container">
+                <p style="color: var(--text-secondary); font-size: 1.2rem;">Loading packages...</p>
+            </div>
+        </section>
+        <script>
+            function redirectToForm() {
+                window.location.href = 'form.html';
+            }
+            document.addEventListener("DOMContentLoaded", () => {
+                const packageContainer = document.getElementById('package-grid-container');
+
+                fetch('tourpackages.json')
+                    .then(response => response.json())
+                    .then(data => {
+
+                        const packages = Array.isArray(data) ? data : (Array.isArray(data.all) ? data.all : Object.values(data).flat());
+
+                        packageContainer.innerHTML = '';
+                        packages.forEach(pkg => {
+                            const starsHtml = "<i class='bx bxs-star'></i>".repeat(5);
+
+                            const featuresHtml = pkg.features.map(feature =>
+                                `<span>${feature}</span>`
+                            ).join('');
+
+                            const cardHtml = `
+                    <div class="package-card">
+                        <div class="package-card-image">
+                            <img src="${pkg.imageSrc}" alt="${pkg.title}">
+                            <span class="package-tag">${pkg.tag}</span>
+                            <span class="package-rating">
+                                <i class='bx bxs-star'></i> ${pkg.rating}
+                            </span>
+                        </div>
+                        <div class="package-card-content">
+                            <h3>${pkg.title}</h3>
+                            <div class="package-location">
+                                <i class='bx bxs-map'></i>
+                                <span>${pkg.location}</span>
+                            </div>
+                            <div class="package-details">
+                                <span><i class='bx bxs-calendar-alt'></i> ${pkg.duration}</span>
+                                <span><i class='bx bxs-group'></i> ${pkg.groupSize}</span>
+                            </div>
+                            <div class="package-features">
+                                ${featuresHtml}
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <strong>₹${pkg.price.toLocaleString('en-IN')}</strong> /person
+                                </div>
+                                <div class="package-reviews">
+                                    <div class="stars">${starsHtml}</div>
+                                    <span>(${pkg.reviewCount})</span>
+                                </div>
+                            </div>
+                            <a href="form.html" class="btn btn-primary btn-book">View Details & Book</a>
+                        </div>
+                    </div>
+                `;
+                            packageContainer.innerHTML += cardHtml;
+                        });
+
+                    })
+                    .catch(error => {
+                        // Handle any errors during the fetch
+                        console.error('Error fetching package data:', error);
+                        packageContainer.innerHTML = '<p style="color: red;">Failed to load packages. Please try again later.</p>';
+                    });
+            });
+        </script>
+</body>
+
+</html>

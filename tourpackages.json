@@ -1,0 +1,93 @@
+{
+  "all": [
+    {
+      "id": 1,
+      "imageSrc": "https://images.pexels.com/photos/853155/pexels-photo-853155.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "alt": "Kashmir Valley",
+      "tag": "Kashmir",
+      "rating": 4.9,
+      "title": "Kashmir Valley Paradise",
+      "location": "Kashmir",
+      "duration": "5 Days",
+      "groupSize": "4-8 people",
+      "features": ["Houseboat Stay", "Dal Lake", "Shikara Ride"],
+      "price": 28000,
+      "reviewCount": 456
+    },
+    {
+      "id": 2,
+      "imageSrc": "https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "alt": "Himalayan Trek",
+      "tag": "Himalayas",
+      "rating": 4.8,
+      "title": "Himalayan Adventure Trek",
+      "location": "Himalayas",
+      "duration": "7 Days",
+      "groupSize": "8-12 people",
+      "features": ["Base Camp Trek", "Mountain Views", "Local Cuisine"],
+      "price": 35000,
+      "reviewCount": 324
+    },
+    {
+      "id": 3,
+      "imageSrc": "https://images.pexels.com/photos/1660995/pexels-photo-1660995.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "tag": "Himachal",
+      "rating": 4.7,
+      "title": "Shimla-Manali Serenity",
+      "location": "Himachal",
+      "duration": "6 Days",
+      "groupSize": "2-6 people",
+      "features": ["Rohtang Pass", "Solang Valley", "Local Sightseeing"],
+      "price": 22000,
+      "reviewCount": 512
+    }
+  ],
+  "kashmir": [
+    {
+      "id": 1,
+      "imageSrc": "https://images.pexels.com/photos/853155/pexels-photo-853155.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "alt": "Kashmir Valley",
+      "tag": "Kashmir",
+      "rating": 4.9,
+      "title": "Kashmir Valley Paradise",
+      "location": "Kashmir",
+      "duration": "5 Days",
+      "groupSize": "4-8 people",
+      "features": ["Houseboat Stay", "Dal Lake", "Shikara Ride"],
+      "price": 28000,
+      "reviewCount": 456
+    }
+  ],
+  "himalayas": [
+    {
+      "id": 2,
+      "imageSrc": "https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "alt": "Himalayan Trek",
+      "tag": "Himalayas",
+      "rating": 4.8,
+      "title": "Himalayan Adventure Trek",
+      "location": "Himalayas",
+      "duration": "7 Days",
+      "groupSize": "8-12 people",
+      "features": ["Base Camp Trek", "Mountain Views", "Local Cuisine"],
+      "price": 35000,
+      "reviewCount": 324
+    }
+  ],
+  "himachal": [
+    {
+      "id": 3,
+      "imageSrc": "https://images.pexels.com/photos/1660995/pexels-photo-1660995.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "tag": "Himachal",
+      "rating": 4.7,
+      "title": "Shimla-Manali Serenity",
+      "location": "Himachal",
+      "duration": "6 Days",
+      "groupSize": "2-6 people",
+      "features": ["Rohtang Pass", "Solang Valley", "Local Sightseeing"],
+      "price": 22000,
+      "reviewCount": 512
+    }
+  ],
+  "uttarakhand": []
+}
